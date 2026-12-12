@@ -11077,7 +11077,5 @@ class TaiwanBuskerPerformanceVenuesTableSeeder extends Seeder
                 'manager_unit' => '通樑保安宮',
             ],
         ]);
-        
-        
     }
 }
